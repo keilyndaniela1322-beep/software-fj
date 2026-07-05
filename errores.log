@@ -1,0 +1,51 @@
+2026-07-04 19:37:00,897 - INFO - --- Inicialización del ciclo de pruebas simuladas ---
+
+2026-07-04 19:37:00,898 - ERROR - Operación 2 [ERROR CONTROLADO]: El correo del cliente no es válido.
+2026-07-04 19:37:00,898 - ERROR - Operación 4 [ERROR CONTROLADO]: El correo del cliente no es válido.
+
+2026-07-04 19:37:00,899 - INFO - Reserva confirmada para Keilyn Acosta
+2026-07-04 19:37:00,899 - INFO - Reserva realizada correctamente. Total: $238.0
+2026-07-04 19:37:00,899 - INFO - Finalizó el proceso de reserva.
+
+2026-07-04 19:37:00,899 - ERROR - La duración debe ser mayor que cero.
+2026-07-04 19:37:00,899 - INFO - Finalizó el proceso de reserva.
+2026-07-04 19:37:00,899 - ERROR - Operación 9 [ERROR CONTROLADO]: La duración debe ser mayor que cero.
+
+2026-07-04 19:37:00,899 - ERROR - Servicio no disponible.
+2026-07-04 19:37:00,899 - INFO - Finalizó el proceso de reserva.
+2026-07-04 19:37:00,900 - ERROR - Operación 10 [ERROR CONTROLADO]: Servicio no disponible.2026-07-04 19:46:16,224 - INFO - --- Inicialización del ciclo de pruebas simuladas ---
+2026-07-04 19:46:16,225 - ERROR - Operación 2 [ERROR CONTROLADO]: El correo del cliente no es válido.
+2026-07-04 19:46:16,225 - ERROR - Operación 4 [ERROR CONTROLADO]: El correo del cliente no es válido.
+2026-07-04 19:46:16,225 - INFO - Reserva confirmada para Keilyn Acosta
+2026-07-04 19:46:16,225 - INFO - Reserva realizada correctamente. Total: $238.0
+2026-07-04 19:46:16,225 - INFO - Finalizó el proceso de reserva.
+2026-07-04 19:46:16,226 - ERROR - La duración debe ser mayor que cero.
+2026-07-04 19:46:16,226 - INFO - Finalizó el proceso de reserva.
+2026-07-04 19:46:16,226 - ERROR - Operación 9 [ERROR CONTROLADO]: La duración debe ser mayor que cero.
+2026-07-04 19:46:16,226 - ERROR - Servicio no disponible.
+2026-07-04 19:46:16,226 - INFO - Finalizó el proceso de reserva.
+2026-07-04 19:46:16,226 - ERROR - Operación 10 [ERROR CONTROLADO]: Servicio no disponible.
+2026-07-04 19:46:38,720 - INFO - --- Inicialización del ciclo de pruebas simuladas ---
+2026-07-04 19:46:38,720 - ERROR - Operación 2 [ERROR CONTROLADO]: El correo del cliente no es válido.
+2026-07-04 19:46:38,721 - ERROR - Operación 4 [ERROR CONTROLADO]: El correo del cliente no es válido.
+2026-07-04 19:46:38,721 - INFO - Reserva confirmada para Keilyn Acosta
+2026-07-04 19:46:38,721 - INFO - Reserva realizada correctamente. Total: $238.0
+2026-07-04 19:46:38,721 - INFO - Finalizó el proceso de reserva.
+2026-07-04 19:46:38,721 - ERROR - La duración debe ser mayor que cero.
+2026-07-04 19:46:38,721 - INFO - Finalizó el proceso de reserva.
+2026-07-04 19:46:38,721 - ERROR - Operación 9 [ERROR CONTROLADO]: La duración debe ser mayor que cero.
+2026-07-04 19:46:38,722 - ERROR - Servicio no disponible.
+2026-07-04 19:46:38,722 - INFO - Finalizó el proceso de reserva.
+2026-07-04 19:46:38,722 - ERROR - Operación 10 [ERROR CONTROLADO]: Servicio no disponible.
+2026-07-04 19:52:35,528 - INFO - --- Inicialización del ciclo de pruebas simuladas ---
+2026-07-04 19:52:35,528 - ERROR - Operación 2 [ERROR CONTROLADO]: El correo del cliente no es válido.
+2026-07-04 19:52:35,528 - ERROR - Operación 4 [ERROR CONTROLADO]: El correo del cliente no es válido.
+2026-07-04 19:52:35,529 - INFO - Reserva confirmada para Keilyn Acosta
+2026-07-04 19:52:35,529 - INFO - Reserva realizada correctamente. Total: $238.0
+2026-07-04 19:52:35,529 - INFO - Finalizó el proceso de reserva.
+2026-07-04 19:52:35,529 - ERROR - La duración debe ser mayor que cero.
+2026-07-04 19:52:35,529 - INFO - Finalizó el proceso de reserva.
+2026-07-04 19:52:35,529 - ERROR - Operación 9 [ERROR CONTROLADO]: La duración debe ser mayor que cero.
+2026-07-04 19:52:35,529 - ERROR - Servicio no disponible.
+2026-07-04 19:52:35,529 - INFO - Finalizó el proceso de reserva.
+2026-07-04 19:52:35,529 - ERROR - Operación 10 [ERROR CONTROLADO]: Servicio no disponible.
